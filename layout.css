@@ -1,0 +1,272 @@
+/****************** menu **************************/
+header nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+header nav a {
+  display: block;
+  padding: 0.8rem 1.2rem;
+}
+
+header {
+  background-color: rgb(118, 188, 247);
+  padding: 1.2rem;
+}
+
+header nav a {
+  color: rgb(110, 58, 0);
+  text-decoration: none;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+/********* tabel  *********************/
+.dl.grid_1-1 dl {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+}
+.dl.grid_1-1 dl {
+  display: grid;
+  gap: 15px 30px; /* 15px mellem rækker, 30px mellem kolonner */
+}
+
+.dl.grid_1-1 dl > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* dt og dd på samme række */
+  align-items: center;
+  padding: 10px 15px;
+  background-color: rgba(118, 188, 247, 0.2); /* lys blå baggrund for hver række */
+  border-radius: 8px;
+}
+
+.dl.grid_1-1 dd {
+  text-align: right;
+  margin: 0;
+  font-weight: 500;
+  color: rgb(110, 58, 0);
+}
+
+/****************** mobil *************************/
+.grid_1-1-1-1 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+@media (max-width: 800px) {
+    
+  .grid_1-1-1-1 {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  /* 1️⃣ chip  */
+  .chip {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+
+  /* 2️⃣ apple og desktop side om side */
+  .apple {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .desktop {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  /* 3️⃣ code  */
+  .code {
+    grid-column: 1 / -1;
+    grid-row: 3;
+  }
+
+  /* 4️⃣ macbook */
+  .macbook {
+    grid-column: 1 / -1;
+    grid-row: 4;
+  }
+
+  /* 5️⃣ keyboard */
+  .keyboard {
+    grid-column: 1 / -1;
+    grid-row: 5;
+  }
+}
+.section.grid_2-1 {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+
+  .mincomputer {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: rgb(110, 58, 0);
+    color: rgb(212, 244, 255);
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: 0.3s ease;
+  }
+}
+/****************** desktop ***************************/
+@media (min-width: 1000px) {
+  /***************** index - forside *******************'*/
+  .section.grid_2-1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+  }
+
+  .section.grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .order {
+    order: -1;
+  }
+
+  /********* tabel  *********************/
+  .dl.grid_1-1 dl {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+  }
+  .dl.grid_1-1 dl {
+    display: grid;
+    gap: 15px 30px; /* 15px mellem rækker, 30px mellem kolonner */
+  }
+
+  .dl.grid_1-1 dl > div {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* dt og dd på samme række */
+    align-items: center;
+    padding: 10px 15px;
+    background-color: rgba(118, 188, 247, 0.2); /* lys blå baggrund for hver række */
+    border-radius: 8px;
+    transition: transform 0.2s;
+  }
+
+  .dl.grid_1-1 dl > div:hover {
+    transform: translateY(-2px); /* lille hover-effekt */
+  }
+
+  .dl.grid_1-1 dt {
+    font-weight: 600;
+    text-align: left;
+  }
+
+  .dl.grid_1-1 dd {
+    text-align: right;
+    margin: 0;
+    font-weight: 500;
+    color: rgb(110, 58, 0);
+  }
+
+  .mincomputer {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: rgb(110, 58, 0);
+    color: rgb(212, 244, 255);
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: 0.3s ease;
+  }
+
+  /******************* min computer ********************/
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  /******************* operativsystemer ********************/
+  .grid_5-3 {
+    display: grid;
+    grid-template-columns: 5fr 3fr;
+    gap: 20px;
+  }
+  .grid_2-3 {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 20px;
+  }
+  .grid_3-2 {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 20px;
+  }
+  .order2 {
+    order: -1;
+  }
+  /********************* komponenter ***********************/
+  .grid_1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    align-items: stretch;
+  }
+  .grid_1-1-1 > div {
+    display: flex;
+  }
+
+  .flex.col {
+    display: flex;
+    flex-direction: column;
+  }
+  .flex.col > :last-child {
+    margin-top: auto;
+  }
+
+  /************************ galleri ***************************/
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .grid_1-1-1-1 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+
+  .grid_1-1-1-1 img {
+    align-self: stretch;
+    object-fit: cover;
+  }
+
+  .macbook {
+    grid-column: 1 / 3;
+    grid-row: 1 / 3;
+  }
+  .keyboard {
+    grid-column: 2 / 5;
+    grid-row: 4 / 3;
+  }
+  .desktop {
+    grid-column: 4 / 5;
+    grid-row: 1 / 2;
+  }
+  .code {
+    grid-column: 3 / 5;
+    grid-row: 2 / 3;
+  }
+  .chip {
+    grid-column: 1 / 2;
+    grid-row: 3/4;
+  }
+  .apple {
+    grid-column: 3/4;
+    grid-row: 1/2;
+  }
+}
